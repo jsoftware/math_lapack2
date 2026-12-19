@@ -20,7 +20,7 @@ Reference BLAS implementation may be orders of magnitude slower than optimized i
 See wiki page: code.jsoftware.com/wiki/Vocabulary/LAPACK
 )
 
-VERSION=: '2.1.10'
+VERSION=: '2.1.11'
 
 RELEASE=: 'j9.4'
 
